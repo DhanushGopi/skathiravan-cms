@@ -1,0 +1,5158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Staatliches&display=swap" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="./styles/style1.css"> -->
+    <title>S.KATHIRAVAN/Home</title>
+
+    <style>
+        :root{
+    --googlesans:"Google Sans", sans-serif;
+    --staatliches:"Staatliches", sans-serif;
+    --anektamil: "Anek Tamil", sans-serif;
+    --black1:#000000;
+    --black2: #1F1F1F;
+    --black3: #4d4d4d;
+    --white1:#fff;
+    --grey1: #f3f3f3;
+    --green1:#FF9999;
+    --green2:#5E4242;
+    --green3:#D81313;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+     background-color: var(--white1);
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 5rem;
+    font-family: var(--googlesans);
+    padding: 2rem;
+}
+
+.tamil-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 5rem;
+    font-family: var(--googlesans);
+    padding: 2rem;
+}
+
+.cont-hides {
+    display: none !important;
+}
+
+/* Language Switcher Container */
+.lang-switch-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  font-family: var(--googlesans);
+  position: relative;
+  z-index: 1001; /* Stay above fixed nav */
+}
+
+.lang-label {
+  font-weight: 700;
+  color: var(--white1);
+  font-size: 1rem;
+}
+
+/* The Switch - The box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The Slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: var(--black3);
+  transition: .4s;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px; width: 26px;
+  left: 4px; bottom: 4px;
+  background-color: white;
+  transition: .4s;
+}
+
+/* When Checked (Tamil Mode) */
+input:checked + .slider {
+  background-color: var(--green3);
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px var(--green3);
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Rounded Sliders */
+.slider.round {
+  border-radius: 34px;
+}
+.slider.round:before {
+  border-radius: 50%;
+}
+
+
+
+/*Web Navbar*/
+.navbar, .footer{
+    width: 58%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--black1);
+    padding: 1rem;
+    border-radius: 6rem;
+     box-shadow: 
+    inset 2px 2px 5px rgba(255, 255, 255, 0.3),
+    inset 5px 5px 10px rgba(241, 241, 241, 0.3),
+    inset -5px -5px 10px rgba(179, 17, 41,0.3),
+     inset -2px -2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.navlogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 3rem;
+}
+
+.navlogo-partylogo{
+    width: 2rem;
+}
+
+.navlogo-candidatename{
+    font-family: var(--staatliches);
+    color: var(--white1);
+    font-size: 2rem;
+}
+
+.navbar-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-btn{
+    padding: 0.5rem 1rem;
+    color: var(--white1);
+    font-size: 1rem;
+    background-color: var(--black1);
+     transition: 0.5s;
+     text-decoration: none;
+     border-radius: 2rem;
+}
+
+.navbar-btn:hover{
+    cursor: pointer;
+    background-color: var(--black2);
+    transition: 0.5s;
+}
+
+/*herosection for Web*/
+
+.herosec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+
+.herosec-img{
+    border-radius: 1rem;
+    height: 640px;
+}
+
+/*Hero Section Right Side*/
+
+.herosec-right{
+    height: 640px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:293px;
+}
+
+.herosec-right-en{
+gap:280px;
+}
+
+/*Party Leaders*/
+
+.partyleaders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.partyleader{
+    border-radius: 0.5rem;
+}
+
+/*herosection content*/
+
+.herosec-content{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.herosec-title{
+    color: var(--black1);
+    font-size: 7rem;
+    font-family: var(--staatliches);
+    line-height: 6rem;
+}
+
+.herosec-subtitle{
+    color: var(--green2);
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+/*Hero Sections Buttons*/
+
+.herosec-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.primary-btn{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--green3);
+    background: linear-gradient(0deg, #D81313 0%, #FF9999 100%);
+    padding: 1rem 2rem 1rem 1rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    box-shadow: 
+    inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+     inset -2px -2px 10px rgba(0, 0, 0, 0.5);
+     transition: 0.5s;
+     border: 0.5px solid var(--green3);
+}
+
+.primary-btn:hover{
+ background: var(--green3);
+ background: linear-gradient(0deg, #D81313  40%, #FF9999  100%);
+ cursor: pointer;
+ transition: 0.5s;
+}
+
+.primary-btnlogo{
+    width:1.5rem;
+}
+
+.primary-btntext{
+    color: var(--white1);
+    font-size: 1.5rem;
+    font-weight: 600;
+
+}
+
+/*Secondary Btn*/
+
+.sec-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 3rem;
+    text-decoration: none;
+    box-shadow: 
+        inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+        inset -2px -2px 10px rgba(0, 0, 0, 0.3);
+    background: 
+        linear-gradient(var(--green1), var(--green1)) padding-box,
+        linear-gradient(180deg,   #D81313, #FF9999) border-box;
+    border: 1px solid transparent;
+}
+
+.sec-btn:hover{
+    box-shadow: 
+        inset 4px 4px 10px rgba(255, 255, 255, 0.5),
+        inset -4px -4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/*About Section*/
+
+.aboutsec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.aboutsec-left{
+    width: 40%;
+    height: 500px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aboutsec-title{
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10rem;
+}
+
+.sec-title{
+    width:100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sec-titletext{
+    font-family: var(--staatliches);
+    font-size: 4rem;
+}
+
+.aboutsec-socialmedialinks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+.aboutsec-socialmedialinks:hover{
+    filter: grayscale(0);
+    transition: 0.5s;
+}
+
+
+.aboutsec-subtitle{
+    font-size: 1.7rem;
+    text-align: justify;
+    color:var(--green2);
+
+}
+
+.aboutsec-img{
+    height: 500px;
+    border-radius: 1rem;
+}
+
+/*Constituency section*/
+
+.consec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sec-content{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.consec-first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+     height: 500px;
+}
+
+.consec-info{
+    width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+    padding: 1rem 2rem;
+    background-color: var(--green3);
+    border-radius: 1rem;
+
+}
+
+.consec-infolabel{
+    font-size: 1rem;
+    color: var(--white1);
+    font-weight: 600;
+}
+
+.consec-infotext{
+    font-size: 3rem;
+    font-family: var(--staatliches);
+    color: var(--white1);
+}
+
+.consec-map{
+width: 100%;
+height: 100%;
+border-radius: 1rem;
+}
+.dummysec{
+    width: 80%;
+    height: 540px;
+}
+
+
+.consec-third{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: 500px;
+}
+
+.consec-thirdsubs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.consec-thirdsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.consec-info1{
+    width: 150px;
+padding: 1rem;
+}
+
+.consec-info3{
+    width: 350px;
+    height: 300px;
+padding: 1rem;
+}
+
+/*Poll Promises*/
+
+.pollsec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pollpromises-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.pollpromises-card{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: var(--white1);
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.pollpromises-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.pollpromisesno{
+    background-color: var(--green3);
+    color: var(--white1);
+    padding: 1rem 2rem;
+    font-size: 3rem;
+    font-family: var(--staatliches);
+    border-radius: 1rem;
+}
+
+.pollpromisestext{
+    font-size: 1.5rem;
+    color: var(--black3);
+    font-weight: 500;
+}
+
+/*Article Card*/
+
+.articlesec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-card{
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.article-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.article-img{
+    width: 250px;
+    border-radius: 1rem;
+}
+
+.article-text{
+font-size: 1.5rem;
+color: var(--black3);
+font-weight: 500;
+}
+
+.third-btn{
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 1rem;
+    text-decoration: none;
+    background:var(--white1);
+    border: 1px solid var(--green3);
+     transition: 0.5s;
+}
+
+.third-btn:hover{
+    transition: 0.5s;
+    color: var(--white1);
+    background-color: var(--green3);
+}
+
+/*Youtube Section*/
+
+.youtubesec-en{
+    border-radius: 2rem;
+}
+
+/*Videos Section*/
+
+.videosec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.video-card{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.video-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.video-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 180px;
+    background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 100%), 
+                url(../assests/videos1.png);
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;    
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.video-btn:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 180px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.playicon{
+    scale: 0.9;
+    transition: 0.5s;
+}
+
+.video-btn:hover .playicon{
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+.shorts-btn{
+    width: 300px;
+    height: 420px;
+     background: linear-gradient(180deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/dioeiz3s/skreels1.png);
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+
+}
+
+.shorts-btn:hover{
+    width: 300px;
+    height: 420px;
+     background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/dioeiz3s/skreels1.png);
+     background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+}
+
+.shorts-btn2{
+     background: linear-gradient(180deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/wo5owqqu/skreels2.png);
+                 background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+}
+
+.shorts-btn2:hover{
+      background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/wo5owqqu/skreels2.png);
+                 background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+}
+
+.shorts-btn3{
+     background: linear-gradient(180deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/9s1z2zco/reels3.png);
+                 background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+}
+
+.shorts-btn3:hover{
+      background: linear-gradient(180deg,rgba(0, 0, 0, 0) 75%, rgba(0, 0, 0, 0.5) 100%), 
+                url(https://media.dinamani.com/dinamani/2026-04-13/9s1z2zco/reels3.png);
+                 background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+}
+
+/*Achievement Section*/
+
+.achievement-en{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.achievement-sec-first{
+    width: 550px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.third-btn-ext{
+    width: 90%;
+    font-family: var(--staatliches);
+    font-size:3rem
+}
+
+
+/*Manifesto*/
+.manifestosec{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    border-radius: 1rem;
+}
+
+.manifestoimg{
+    width: 420px
+}
+
+.manifesto-content{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.manifesto-title{
+    font-family: var(--staatliches);
+    font-size: 4rem;
+}
+
+.manifesto-subtext{
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--black3);
+}
+
+.primary-btn-ext{
+    width: 550px;
+    margin-top: 2rem;
+}
+
+/*Footer*/
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 4rem;
+    border-radius: 1rem;
+}
+
+.footerlogo{
+    margin-left: 0rem;
+}
+
+.footer-text{
+    font-size: 1rem;
+    color: var(--white1);
+
+}
+
+.navbar-mob{
+    display: none;
+}
+
+.navbar-mob-dummy{
+    display: none;
+}
+
+
+/*For Tamil Page*/
+
+/*Navbar Section Tamil*/
+.navlogo-candidatename-ta{
+    font-family: var(--anektamil);
+    color: var(--white1);
+    font-weight: 900;
+    font-size: 1.5rem;
+}
+
+/*Hero Section Tamil*/
+
+.herosec-title-ta{
+    color: var(--black1);
+    font-size: 4.5rem;
+    font-weight: 900;
+    font-family: var(--anektamil);
+    line-height: 6rem;
+}
+
+.herosec-subtitle-ta{
+    color: var(--green2);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+
+.primary-btntext-ta{
+    color: var(--white1);
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+/*About Section Tamil*/
+ .sec-partylogo-ta{
+
+    width: 64px;
+}
+
+
+.sec-titletext-ta{
+    font-family: var(--anektamil);
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+
+.aboutsec-left-ta{
+    justify-content: center;
+}
+
+.aboutsec-subtitle-ta{
+    font-size: 1.7rem;
+    text-align: left;
+    color:var(--green2);
+
+}
+
+/*Consistuency Section Tamil*/
+
+.consec-infotext-ta{
+    font-size: 2rem;
+    font-family: var(--anektamil);
+}
+
+.consec-first-ta{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-map-ta{
+border-radius: 1rem;
+height: 210px;
+}
+
+.consec-img-ta{
+width: 300px;
+}
+
+/*Achievement Tamil*/
+
+.third-btn-ext-ta{
+    width: 90%;
+    font-family: var(--anektamil);
+    font-size:1.5rem;
+    font-weight:900;
+}
+
+/*Manifesto Tamil*/
+.manifesto-title-ta{
+    font-family: var(--anektamil);
+    font-size: 1.6rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.primary-btn-ext-text-ta{
+    font-size: 1.2rem;
+}
+
+
+
+@media screen and (min-width: 320px) and (max-width: 520px) {
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2.5rem;
+    font-family: var(--googlesans);
+    padding: 1rem;
+}
+
+/* .navbar-mob-dummy{
+    display: hide;
+} */
+
+
+ .navbar{
+        display: none;
+}
+
+    /*Mobile Navbar*/
+.navbar-mob{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--black1);
+    padding: 1rem;
+    border-radius: 1rem;
+    gap: 2rem;
+     box-shadow: 
+    inset 2px 2px 5px rgba(255, 255, 255, 0.3),
+    inset 5px 5px 10px rgba(220, 220, 220, 0.3),
+    inset -5px -5px 10px rgba(179, 17, 41,0.3),
+    inset -2px -2px 5px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    /* left: 0; */
+    /* width: 100%; */
+    z-index: 1000;
+    margin: 1rem;
+}
+
+.navlogo-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 0rem;
+}
+
+.navbar-upper-mobile{
+     width: 240px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.navlogo-partylogo-mob{
+    width: 2rem;
+}
+
+.navlogo-candidatename-mob{
+    font-family: var(--staatliches);
+    color: var(--white1);
+    font-size: 2rem;
+}
+
+.navbar-btns-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.navbar-mob-hide{
+    display: none;
+}
+
+.navbar-btn-mob{
+    padding: 0.5rem 1rem;
+    color: var(--white1);
+    font-size: 1rem;
+    background-color: var(--black1);
+     transition: 0.5s;
+     text-decoration: none;
+     border-radius: 2rem;
+}
+
+.navbar-btn-mob:hover{
+    cursor: pointer;
+    background-color: var(--black2);
+    transition: 0.5s;
+}
+
+.navbar-mob-dummy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    color: var(--white1);
+}
+
+/*Hero Section*/
+ .herosec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 5rem;
+}
+
+
+.herosec-img{
+    border-radius: 1rem;
+    height: 340px;
+}
+
+/*Hero Section Right Side*/
+
+.herosec-right{
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:1rem;
+}
+
+/*Party Leaders*/
+
+.partyleaders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.partyleader{
+    height: 73px;
+    border-radius: 0.5rem;
+}
+
+/*herosection content*/
+
+.herosec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.herosec-title{
+    color: var(--black1);
+    font-size: 4rem;
+    font-family: var(--staatliches);
+    line-height: 3rem;
+}
+
+.herosec-subtitle{
+    text-align: center;
+    color: var(--green2);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/*Hero Sections Buttons*/
+
+.herosec-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0rem;
+}
+
+.primary-btn{
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+   background: var(--green3);
+    background: linear-gradient(0deg, #D81313 0%, #FF9999 100%);
+    padding: 0.5rem 1rem 0.5rem 0.5rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    box-shadow: 
+    inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+     inset -2px -2px 10px rgba(0, 0, 0, 0.5);
+     transition: 0.5s;
+     border: 0.5px solid var(--green3);
+}
+
+.primary-btn:hover{
+ background: var(--green3);
+ background: linear-gradient(0deg, #D81313  40%, #FF9999  100%);
+ cursor: pointer;
+ transition: 0.5s;
+}
+
+.primary-btnlogo{
+    width:1rem;
+}
+
+.primary-btntext{
+    color: var(--white1);
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+
+/*Secondary Btn*/
+
+.sec-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 3rem;
+    text-decoration: none;
+    box-shadow: 
+        inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+        inset -2px -2px 10px rgba(0, 0, 0, 0.3);
+    background: 
+        linear-gradient(var(--green1), var(--green1)) padding-box,
+        linear-gradient(180deg,  rgba(48, 141, 53, 1), rgba(96, 215, 102, 1)) border-box;
+    border: 1px solid transparent;
+}
+
+.sec-btn:hover{
+    box-shadow: 
+        inset 4px 4px 10px rgba(255, 255, 255, 0.5),
+        inset -4px -4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+/*About Section*/
+
+.aboutsec{
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.aboutsec-left{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aboutsec-title{
+    width: 280px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.sec-title{
+    width:280px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sec-titletext{
+    font-family: var(--staatliches);
+    font-size: 2rem;
+}
+
+.aboutsec-title-mob{
+    width: auto;
+}
+
+.sec-partylogo{
+    width: 2rem;
+}
+
+.aboutsec-socialmedialinks{
+    display: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+.aboutsec-socialmedialinks:hover{
+    filter: grayscale(0);
+    transition: 0.5s;
+}
+
+.socialmedia-icon img{
+    width: 1.5rem;
+}
+
+.aboutsec-subtitle{
+    width: 270px;
+    font-size: 1rem;
+    text-align: justify;
+    color:var(--green2);
+
+}
+
+.aboutsec-img{
+    height: 280px;
+}
+
+
+
+/*Constituency section*/
+
+
+.consec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.consec-first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-info{
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--green3);
+    border-radius: 1rem;
+
+}
+
+.consec-infolabel{
+    font-size: 1rem;
+    color: var(--white1);
+    font-weight: 600;
+}
+
+.consec-infotext{
+    font-size: 2rem;
+    font-family: var(--staatliches);
+    color: var(--white1);
+}
+
+.consec-map{
+width: 280px;
+border-radius: 1rem;
+}
+
+.consec-third{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+     height: auto;
+}
+
+.consec-thirdsubs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.consec-thirdsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.consec-info1{
+    width: 130px;
+padding: 0.5rem;
+}
+
+.consec-info3{
+    width: 280px;
+    height: auto;
+padding: 0.5rem;
+}
+
+.consec-img{
+    width:250px;
+}
+
+/*Poll Promises*/
+
+.pollsec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.pollpromises-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+
+.pollpromises-card{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: var(--white1);
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.pollpromises-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.pollpromisesno{
+    background-color: var(--green3);
+    color: var(--white1);
+    padding: 0.5rem 1rem;
+    font-size: 2rem;
+    font-family: var(--staatliches);
+    border-radius: 0.5rem;
+}
+
+.pollpromisestext{
+    font-size: 1rem;
+    color: var(--black3);
+    font-weight: 500;
+}
+/*Youtube Section*/
+
+.youtubesec-en{
+    width: 280px;
+    height: 200px;
+}
+
+/*Article Card*/
+
+.articlesec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.article-card{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.article-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.article-img{
+    width: 260px;
+    border-radius: 1rem;
+}
+
+.article-text{
+font-size: 1rem;
+color: var(--black3);
+font-weight: 500;
+}
+
+.third-btn{
+    width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    background:var(--white1);
+    border: 1px solid var(--green3);
+     transition: 0.5s;
+}
+
+.third-btn:hover{
+    transition: 0.5s;
+    color: var(--white1);
+    background-color: var(--green3);
+}
+
+/*Videos Section*/
+
+.videosec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.video-card{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.video-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.video-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 260px;
+    height: 150px;
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;    
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.video-btn:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 180px;
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.playicon{
+    scale: 0.9;
+    transition: 0.5s;
+}
+
+.video-btn:hover .playicon{
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+.shorts-btn{
+    width: 260px;
+    height: 320px;
+}
+
+.shorts-btn:hover{
+    width: 260px;
+    height: 320px;
+}
+
+/*Achievement Section*/
+
+.achievement-en{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.achievement-sec-first{
+    width: 300px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.third-btn-ext{
+    width: 90%;
+    font-family: var(--staatliches);
+    font-size:1.5rem
+}
+
+
+
+
+/*Manifesto*/
+.manifestosec{
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    border-radius: 1rem;
+}
+
+.manifestoimg{
+    width: 260px
+}
+
+.manifesto-content{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.manifesto-title{
+    font-family: var(--staatliches);
+    font-size: 1.7rem;
+
+}
+
+.manifesto-subtext{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--black3);
+    text-align: center;
+}
+
+.primary-btn-ext{
+    width: 240px;
+    margin-top: 1rem;
+}
+
+.footer{
+    width: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 0.5rem;
+    /* margin-bottom: 2rem; */
+}
+
+.footer-btns{
+    display: none;
+}
+
+.footer-text{
+    font-size: 0.7rem;
+}
+
+
+/*For Tamil Page*/
+
+/*Navbar Section Tamil*/
+.navlogo-candidatename-mob-ta{
+    font-family: var(--anektamil);
+    color: var(--white1);
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+/*Hero Section Tamil*/
+
+.herosec-ta{
+    margin-top: 3rem;
+}
+
+.herosec-title-ta{
+    color: var(--black1);
+    font-size: 2.5rem;
+    font-weight: 900;
+    font-family: var(--anektamil);
+    line-height: 3rem;
+}
+
+.herosec-subtitle-ta{
+    color: var(--green2);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+
+.primary-btntext-ta{
+    color: var(--white1);
+    font-size: 0.7rem;
+    font-weight: 600;
+
+}
+/*About Section Tamil*/
+ .sec-partylogo-ta{
+    width: 40px;
+}
+
+
+.sec-titletext-ta{
+    font-family: var(--anektamil);
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.aboutsec-left-ta{
+    justify-content: center;
+}
+
+.aboutsec-subtitle-ta{
+    font-size: 1rem;
+    text-align: left;
+    color:var(--green2);
+
+}
+
+/*Consistuency Section Tamil*/
+
+.consec-infotext-ta{
+    font-size: 1.5rem;
+    font-family: var(--anektamil);
+}
+
+.consec-first-ta{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-map-ta{
+border-radius: 1rem;
+height: 210px;
+}
+
+.consec-img-ta{
+width: 250px;
+}
+
+/*Achievement Tamil*/
+
+.third-btn-ext-ta{
+    width: 90%;
+    font-family: var(--anektamil);
+    font-size:1rem;
+    font-weight:900;
+}
+
+/*Manifesto Tamil*/
+.manifesto-title-ta{
+    font-family: var(--anektamil);
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.primary-btn-ext-text-ta{
+    font-size: 0.9rem;
+}
+
+.footer-text-ta{
+    font-size: 0.4rem;
+}
+
+    /* .aboutsec{
+        display: none;
+    }
+     */
+
+    /* .pollsec{
+        display: none;
+    } */
+
+    /* .articlesec{
+        display: none;
+    } */
+
+    /* .videosec{
+        display: none;
+    } */
+   
+
+    /* .manifestosec{
+        display: none;
+    } */
+
+    /* .dummysec{
+        display: none;
+    } */
+}
+
+
+@media screen and (min-width: 520px) and (max-width: 720px) {
+
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2.5rem;
+    font-family: var(--googlesans);
+    padding: 1rem;
+}
+
+ .navbar{
+        display: none;
+}
+
+    /*Mobile Navbar*/
+.navbar-mob{
+    width: 460px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--black1);
+    padding: 1rem;
+    border-radius: 1rem;
+    gap: 2rem;
+     box-shadow: 
+    inset 2px 2px 5px rgba(255, 255, 255, 0.3),
+    inset 5px 5px 10px rgba(201, 201, 201, 0.3),
+    inset -5px -5px 10px rgba(179, 17, 41,0.3),
+    inset -2px -2px 5px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    /* left: 0; */
+    /* width: 100%; */
+    z-index: 1000;
+    margin: 1rem;
+}
+
+.navlogo-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 0rem;
+}
+
+.navbar-upper-mobile{
+     width: 440px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.navlogo-partylogo-mob{
+    width: 2rem;
+}
+
+.navlogo-candidatename-mob{
+    font-family: var(--staatliches);
+    color: var(--white1);
+    font-size: 2rem;
+}
+
+.navbar-btns-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.navbar-mob-hide{
+    display: none;
+}
+
+.navbar-btn-mob{
+    padding: 1rem 2rem;
+    color: var(--white1);
+    font-size: 1.5rem;
+    background-color: var(--black1);
+     transition: 0.5s;
+     text-decoration: none;
+     border-radius: 2rem;
+}
+
+.navbar-btn-mob:hover{
+    cursor: pointer;
+    background-color: var(--black2);
+    transition: 0.5s;
+}
+
+.navbar-mob-dummy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    color: var(--white1);
+}
+
+/*Hero Section*/
+ .herosec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 6rem;
+}
+
+
+.herosec-img{
+    border-radius: 1rem;
+    height: 540px;
+}
+
+/*Hero Section Right Side*/
+
+.herosec-right{
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:1rem;
+}
+
+/*Party Leaders*/
+
+.partyleaders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.partyleader{
+    height: 120px;
+    border-radius: 0.5rem;
+}
+
+/*herosection content*/
+
+.herosec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.herosec-title{
+    color: var(--black1);
+    font-size: 6rem;
+    font-family: var(--staatliches);
+    line-height: 5rem;
+}
+
+.herosec-subtitle{
+    text-align: center;
+    color: var(--green2);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/*Hero Sections Buttons*/
+
+.herosec-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.primary-btn{
+    width: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem 0.5rem 0.5rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    box-shadow: 
+    inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+     inset -2px -2px 10px rgba(0, 0, 0, 0.5);
+     transition: 0.5s;
+     border: 0.5px solid var(--green3);
+}
+
+.primary-btn:hover{
+ 
+ cursor: pointer;
+ transition: 0.5s;
+}
+
+.primary-btnlogo{
+    width:1rem;
+}
+
+.primary-btntext{
+    color: var(--white1);
+    font-size: 1.5rem;
+    font-weight: 600;
+
+}
+
+/*Secondary Btn*/
+
+/* .sec-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 3rem;
+    text-decoration: none;
+    box-shadow: 
+        inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+        inset -2px -2px 10px rgba(0, 0, 0, 0.3);
+    background: 
+        linear-gradient(var(--green1), var(--green1)) padding-box,
+        linear-gradient(180deg,  rgba(48, 141, 53, 1), rgba(96, 215, 102, 1)) border-box;
+    border: 1px solid transparent;
+}
+
+.sec-btn:hover{
+    box-shadow: 
+        inset 4px 4px 10px rgba(255, 255, 255, 0.5),
+        inset -4px -4px 10px rgba(0, 0, 0, 0.3);
+} */
+
+
+/*About Section*/
+
+.aboutsec{
+    width: 440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.aboutsec-left{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aboutsec-title{
+    width: 460px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4.5rem;
+    flex-wrap: wrap;
+}
+
+.sec-title{
+    width:460px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sec-titletext{
+    font-family: var(--staatliches);
+    font-size: 4rem;
+}
+
+.aboutsec-title-mob{
+    width: auto;
+}
+
+.sec-partylogo{
+    width: 4rem;
+}
+
+.aboutsec-socialmedialinks{
+    display: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+.aboutsec-socialmedialinks:hover{
+    filter: grayscale(0);
+    transition: 0.5s;
+}
+
+.socialmedia-icon img{
+    width: 2rem;
+}
+
+.aboutsec-subtitle{
+    width: 440px;
+    font-size: 1.5rem;
+    text-align: justify;
+    color:var(--green2);
+
+}
+
+.aboutsec-img{
+    height: 420px;
+}
+
+
+
+/*Constituency section*/
+
+
+.consec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.consec-first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-info{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+    padding: 1rem 1.5rem;
+    background-color: var(--green3);
+    border-radius: 1rem;
+
+}
+
+.consec-infolabel{
+    font-size: 1rem;
+    color: var(--white1);
+    font-weight: 600;
+}
+
+.consec-infotext{
+    font-size: 4rem;
+    font-family: var(--staatliches);
+    color: var(--white1);
+}
+
+.consec-map{
+width: 440px;
+border-radius: 1rem;
+}
+
+.consec-third{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+     height: auto;
+}
+
+.consec-thirdsubs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.consec-thirdsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.consec-info1{
+    width: 180px;
+padding: 1rem ;
+}
+
+.consec-info3{
+    width: 400px;
+    height: auto;
+padding: 1rem 1.5rem;
+}
+
+.consec-img{
+    width:250px;
+}
+
+/*Youtube Section*/
+
+.youtubesec-en{
+    width: 480px;
+    height: 300px;
+}
+
+
+/*Poll Promises*/
+
+.pollsec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pollpromises-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.pollpromises-card{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: var(--white1);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.pollpromises-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.pollpromisesno{
+    background-color: var(--green3);
+    color: var(--white1);
+    padding: 0.5rem 1rem;
+    font-size: 2rem;
+    font-family: var(--staatliches);
+    border-radius: 0.5rem;
+}
+
+.pollpromisestext{
+    font-size: 1.5rem;
+    color: var(--black3);
+    font-weight: 500;
+}
+
+/*Article Card*/
+
+.articlesec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-card{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.article-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.article-img{
+    width: 400px;
+    border-radius: 1rem;
+}
+
+.article-text{
+font-size: 1.5rem;
+color: var(--black3);
+font-weight: 500;
+}
+
+.third-btn{
+    width: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    background:var(--white1);
+    border: 1px solid var(--green3);
+     transition: 0.5s;
+}
+
+.third-btn:hover{
+    transition: 0.5s;
+    color: var(--white1);
+    background-color: var(--green3);
+}
+
+/*Videos Section*/
+
+.videosec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.video-card{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.video-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.video-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 250px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;    
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.video-btn:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 400px;
+    height: 250px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.playicon{
+    scale: 0.9;
+    transition: 0.5s;
+}
+
+.video-btn:hover .playicon{
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+.shorts-btn{
+    width: 400px;
+    height: 520px;
+}
+
+.shorts-btn:hover{
+    width: 400px;
+    height: 520px;
+}
+
+
+/*Achievement Section*/
+
+.achievement-en{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.achievement-sec-first{
+    width: 500px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.third-btn-ext{
+    width: 90%;
+    font-family: var(--staatliches);
+    font-size:1.5rem
+}
+
+
+/*Manifesto*/
+.manifestosec{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    border-radius: 1rem;
+}
+
+.manifestoimg{
+    width: 380px
+}
+
+.manifesto-content{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.manifesto-title{
+    font-family: var(--staatliches);
+    font-size: 2.5rem;
+
+}
+
+.manifesto-subtext{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--black3);
+    text-align: center;
+}
+
+.primary-btn-ext{
+    width: 340px;
+    margin-top: 1rem;
+}
+
+.footer{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 0.5rem;
+    /* margin-bottom: 2rem; */
+}
+
+.footer-btns{
+    display: none;
+}
+
+
+/*For Tamil Page*/
+
+/*Navbar Section Tamil*/
+.navlogo-candidatename-mob-ta{
+    font-family: var(--anektamil);
+    color: var(--white1);
+    font-weight: 900;
+    font-size: 1.5rem;
+}
+
+/*Hero Section Tamil*/
+
+.herosec-ta{
+    margin-top: 5rem;
+}
+
+.herosec-title-ta{
+    color: var(--black1);
+    font-size: 3.5rem;
+    font-weight: 900;
+    font-family: var(--anektamil);
+    line-height: 3rem;
+}
+
+.herosec-subtitle-ta{
+    color: var(--green2);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.primary-btntext-ta{
+    color: var(--white1);
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+/*About Section Tamil*/
+ .sec-partylogo-ta{
+    width: 40px;
+}
+
+
+.sec-titletext-ta{
+    font-family: var(--anektamil);
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.aboutsec-left-ta{
+    justify-content: center;
+}
+
+.aboutsec-subtitle-ta{
+    font-size: 1.3rem;
+    text-align: left;
+    color:var(--green2);
+
+}
+
+/*Consistuency Section Tamil*/
+
+.consec-infotext-ta{
+    font-size: 1.5rem;
+    font-family: var(--anektamil);
+}
+
+.consec-first-ta{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-map-ta{
+border-radius: 1rem;
+height: 210px;
+}
+
+.consec-img-ta{
+width: 250px;
+}
+
+/*Achievement Tamil*/
+
+.third-btn-ext-ta{
+    width: 90%;
+    font-family: var(--anektamil);
+    font-size:1.5rem;
+    font-weight:900;
+}
+
+/*Manifesto Tamil*/
+.manifesto-title-ta{
+    font-family: var(--anektamil);
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.primary-btn-ext-text-ta{
+    font-size: 1rem;
+}
+
+.footer-text-ta{
+    font-size: 0.7rem;
+}
+
+
+    /* .aboutsec{
+        display: none;
+    }
+     */
+
+    /* .pollsec{
+        display: none;
+    } */
+
+    /* .articlesec{
+        display: none;
+    } */
+
+    /* .videosec{
+        display: none;
+    } */
+   
+
+    /* .manifestosec{
+        display: none;
+    } */
+
+    /* .dummysec{
+        display: none;
+    } */
+}
+
+
+@media screen and (min-width: 720px) and (max-width: 1080px) {
+
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2.5rem;
+    font-family: var(--googlesans);
+    padding: 1rem;
+}
+
+ .navbar{
+        display: none;
+}
+
+    /*Mobile Navbar*/
+.navbar-mob{
+    width: 660px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--black1);
+    padding: 1rem;
+    border-radius: 1rem;
+    gap: 2rem;
+    box-shadow: 
+    inset 2px 2px 5px rgba(255, 255, 255, 0.3),
+    inset 5px 5px 10px rgba(221, 221, 221, 0.3),
+    inset -5px -5px 10px rgba(179, 17, 41,0.3),
+    inset -2px -2px 5px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    /* left: 0; */
+    /* width: 100%; */
+    z-index: 1000;
+    margin: 1rem;
+}
+
+.navlogo-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 0rem;
+}
+
+.navbar-upper-mobile{
+     width: 600px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.navlogo-partylogo-mob{
+    width: 2rem;
+}
+
+.navlogo-candidatename-mob{
+    font-family: var(--staatliches);
+    color: var(--white1);
+    font-size: 2rem;
+}
+
+.navbar-btns-mob{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.navbar-mob-hide{
+    display: none;
+}
+
+.navbar-btn-mob{
+    padding: 1rem 2rem;
+    color: var(--white1);
+    font-size: 1.5rem;
+    background-color: var(--black1);
+     transition: 0.5s;
+     text-decoration: none;
+     border-radius: 2rem;
+}
+
+.navbar-btn-mob:hover{
+    cursor: pointer;
+    background-color: var(--black2);
+    transition: 0.5s;
+}
+
+.navbar-mob-dummy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    color: var(--white1);
+}
+
+/*Hero Section*/
+ .herosec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.herosec-img{
+    border-radius: 1rem;
+    height: 720px;
+}
+
+/*Hero Section Right Side*/
+
+.herosec-right{
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:1rem;
+}
+
+/*Party Leaders*/
+
+.partyleaders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.partyleader{
+    height: 163px;
+    border-radius: 0.5rem;
+}
+
+/*herosection content*/
+
+.herosec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.herosec-title{
+    color: var(--black1);
+    font-size: 8.5rem;
+    font-family: var(--staatliches);
+    line-height: 7rem;
+}
+
+.herosec-subtitle{
+    color: var(--green2);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/*Hero Sections Buttons*/
+
+.herosec-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.primary-btn{
+    border-radius: 4rem;
+    width: 640px;
+}
+
+
+.primary-btnlogo{
+    width:1.5rem;
+}
+
+.primary-btntext{
+    color: var(--white1);
+    font-size: 1.5rem;
+    font-weight: 600;
+
+}
+
+/*Secondary Btn*/
+
+.sec-btn{
+    font-size: 1.5rem;
+    width: 240px;
+}
+
+
+
+/*About Section*/
+
+.aboutsec{
+    width: 660px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.aboutsec-left{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aboutsec-title{
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4.5rem;
+    flex-wrap: wrap;
+}
+
+.sec-title{
+    width:600px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sec-titletext{
+    font-family: var(--staatliches);
+    font-size: 5rem;
+}
+
+.aboutsec-title-mob{
+    width: auto;
+}
+
+.sec-partylogo{
+    width: 5rem;
+}
+
+.aboutsec-socialmedialinks{
+    display: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+.aboutsec-socialmedialinks:hover{
+    filter: grayscale(0);
+    transition: 0.5s;
+}
+
+.socialmedia-icon img{
+    width: 3rem;
+}
+
+.aboutsec-subtitle{
+    width: 600px;
+    font-size: 1.7rem;
+    text-align: justify;
+    color:var(--green2);
+
+}
+
+.aboutsec-img{
+    height: 600px;
+}
+
+
+
+/*Constituency section*/
+
+
+.consec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.consec-first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-info{
+    width: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+    padding: 1rem 1.5rem;
+    background-color: var(--green3);
+    border-radius: 1rem;
+
+}
+
+.consec-infolabel{
+    font-size: 1rem;
+    color: var(--white1);
+    font-weight: 600;
+}
+
+.consec-infotext{
+    font-size: 4rem;
+    font-family: var(--staatliches);
+    color: var(--white1);
+}
+
+.consec-map{
+width: 585px;
+border-radius: 1rem;
+}
+
+.consec-third{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+     height: auto;
+}
+
+.consec-thirdsubs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.consec-thirdsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.consec-info1{
+    width: 265px;
+padding: 1rem ;
+}
+
+.consec-info3{
+    width: 560px;
+    height: auto;
+padding: 1rem 1.5rem;
+}
+
+.consec-img{
+    width:250px;
+}
+
+
+/*Youtube Section*/
+
+.youtubesec-en{
+    width: 680px;
+    height: 500px;
+}
+
+
+/*Poll Promises*/
+
+.pollsec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pollpromises-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.pollpromises-card{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: var(--white1);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.pollpromises-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.pollpromisesno{
+    background-color: var(--green3);
+    color: var(--white1);
+    padding: 0.5rem 1rem;
+    font-size: 2rem;
+    font-family: var(--staatliches);
+    border-radius: 0.5rem;
+}
+
+.pollpromisestext{
+    font-size: 1.7rem;
+    color: var(--black3);
+    font-weight: 500;
+}
+
+/*Article Card*/
+
+.articlesec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-card{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.article-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.article-img{
+    width: 600px;
+    border-radius: 1rem;
+}
+
+.article-text{
+font-size: 1.7rem;
+color: var(--black3);
+font-weight: 500;
+}
+
+.third-btn{
+    width: 560px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    background:var(--white1);
+    border: 1px solid var(--green3);
+     transition: 0.5s;
+}
+
+.third-btn:hover{
+    transition: 0.5s;
+    color: var(--white1);
+    background-color: var(--green3);
+}
+
+/*Videos Section*/
+
+.videosec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.video-card{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.video-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.video-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 350px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;    
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.video-btn:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: 350px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.playicon{
+    scale: 0.9;
+    transition: 0.5s;
+}
+
+.video-btn:hover .playicon{
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+.shorts-btn{
+    width: 600px;
+    height: 720px;
+}
+
+.shorts-btn:hover{
+    width: 600px;
+    height: 720px;
+}
+
+/*Achievement Section*/
+
+.achievement-en{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.achievement-sec-first{
+    width: 700px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.third-btn-ext{
+    width: 90%;
+    font-family: var(--staatliches);
+    font-size:2rem
+}
+
+/*Manifesto*/
+.manifestosec{
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    border-radius: 1rem;
+}
+
+.manifestoimg{
+    width: 420px
+}
+
+.manifesto-content{
+    width: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.manifesto-title{
+    font-family: var(--staatliches);
+    font-size: 3.8rem;
+
+}
+
+.manifesto-subtext{
+    font-size: 1.7rem;
+    font-weight: 500;
+    color: var(--black3);
+    text-align: center;
+}
+
+.primary-btn-ext{
+    width: 500px;
+    margin-top: 1rem;
+}
+
+.footer{
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: 1.5rem;
+    gap: 0.5rem;
+    /* margin-bottom: 2rem; */
+}
+
+.footer-btns{
+    display: none;
+}
+
+
+/*For Tamil Page*/
+
+/*Navbar Section Tamil*/
+.navlogo-candidatename-mob-ta{
+    font-family: var(--anektamil);
+    color: var(--white1);
+    font-weight: 900;
+    font-size: 2rem;
+}
+
+/*Hero Section Tamil*/
+
+.herosec-ta{
+    margin-top: 5rem;
+}
+
+.herosec-title-ta{
+    color: var(--black1);
+    font-size: 4.5rem;
+    font-weight: 900;
+    font-family: var(--anektamil);
+    line-height: 4rem;
+}
+
+.herosec-subtitle-ta{
+    color: var(--green2);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.primary-btntext-ta{
+    color: var(--white1);
+    font-size: 1.5rem;
+    font-weight: 600;
+
+}
+/*About Section Tamil*/
+ .sec-partylogo-ta{
+    width: 64px;
+}
+
+
+.sec-titletext-ta{
+    font-family: var(--anektamil);
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.aboutsec-left-ta{
+    justify-content: center;
+}
+
+.aboutsec-subtitle-ta{
+    font-size: 1.5rem;
+    text-align: left;
+    color:var(--green2);
+
+}
+
+/*Consistuency Section Tamil*/
+
+.consec-infotext-ta{
+    font-size: 2rem;
+    font-family: var(--anektamil);
+}
+
+.consec-first-ta{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-map-ta{
+border-radius: 1rem;
+height: 210px;
+}
+
+.consec-img-ta{
+width: 250px;
+}
+
+/*Achievement Tamil*/
+
+.third-btn-ext-ta{
+    width: 90%;
+    font-family: var(--anektamil);
+    font-size:2rem;
+    font-weight:900;
+}
+
+/*Manifesto Tamil*/
+.manifesto-title-ta{
+    font-family: var(--anektamil);
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.primary-btn-ext-text-ta{
+    font-size: 1.5rem;
+}
+
+.footer-text-ta{
+    font-size: 0.6rem;
+}
+
+
+
+    /* .aboutsec{
+        display: none;
+    }
+     */
+
+    /* .pollsec{
+        display: none;
+    } */
+
+    /* .articlesec{
+        display: none;
+    } */
+
+    /* .videosec{
+        display: none;
+    } */
+   
+
+    /* .manifestosec{
+        display: none;
+    } */
+
+    /* .dummysec{
+        display: none;
+    } */
+}
+
+ 
+@media screen and (min-width: 1080px) and (max-width: 1800px) {
+
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2.5rem;
+    font-family: var(--googlesans);
+    padding: 1rem;
+}
+
+.navbar-mob{
+    display: none;
+}
+
+/*Web Navbar*/
+.navbar, .footer{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--black1);
+    padding: 1rem;
+    border-radius: 3rem;
+     box-shadow: 
+    inset 2px 2px 5px rgba(255, 255, 255, 0.3),
+    inset 5px 5px 10px rgba(197, 197, 197, 0.3),
+    inset -5px -5px 10px rgba(179, 17, 41,0.3),
+     inset -2px -2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.navlogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 3rem;
+}
+
+.navlogo-partylogo{
+    width: 2rem;
+}
+
+.navlogo-candidatename{
+    font-family: var(--staatliches);
+    color: var(--white1);
+    font-size: 2rem;
+}
+
+.navbar-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.navbar-btn{
+    padding: 0.5rem 1rem;
+    color: var(--white1);
+    font-size: 1rem;
+    background-color: var(--black1);
+     transition: 0.5s;
+     text-decoration: none;
+     border-radius: 2rem;
+}
+
+.navbar-btn:hover{
+    cursor: pointer;
+    background-color: var(--black2);
+    transition: 0.5s;
+}
+
+
+/*Hero Section*/
+ .herosec{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+    gap: 1rem;
+    margin-top: 0rem;
+}
+
+
+.herosec-img{
+    border-radius: 1rem;
+    height: 540px;
+}
+
+/*Hero Section Right Side*/
+
+.herosec-right{
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:200pxpx;
+}
+
+/*Party Leaders*/
+
+.partyleaders{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.partyleader{
+    height: 127px;
+    border-radius: 0.5rem;
+}
+
+/*herosection content*/
+
+.herosec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.herosec-title{
+    color: var(--black1);
+    font-size: 6rem;
+    font-family: var(--staatliches);
+    line-height: 5rem;
+}
+
+.herosec-subtitle{
+    width: 450px;
+    color: var(--green2);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+/*Hero Sections Buttons*/
+
+.herosec-btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.primary-btn{
+    width: 400px;
+}
+
+/* .primary-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--green3);
+    background: linear-gradient(0deg, rgba(48, 141, 53, 1) 0%, rgba(96, 215, 102, 1) 100%);
+    padding: 0.5rem 1rem 0.5rem 0.5rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    box-shadow: 
+    inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+     inset -2px -2px 10px rgba(0, 0, 0, 0.5);
+     transition: 0.5s;
+     border: 0.5px solid var(--green3);
+}
+
+.primary-btn:hover{
+ background: var(--green3);
+ background: linear-gradient(0deg, rgba(48, 141, 53, 1) 0%, rgba(96, 215, 102, 1) 70%);
+ cursor: pointer;
+ transition: 0.5s;
+}
+
+.primary-btnlogo{
+    width:1rem;
+}
+
+.primary-btntext{
+    color: var(--white1);
+    font-size: 1rem;
+    font-weight: 600;
+
+} */
+
+/*Secondary Btn*/
+
+/* .sec-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 3rem;
+    text-decoration: none;
+    box-shadow: 
+        inset 2px 2px 10px rgba(255, 255, 255, 0.5),
+        inset -2px -2px 10px rgba(0, 0, 0, 0.3);
+    background: 
+        linear-gradient(var(--green1), var(--green1)) padding-box,
+        linear-gradient(180deg,  rgba(48, 141, 53, 1), rgba(96, 215, 102, 1)) border-box;
+    border: 1px solid transparent;
+}
+
+.sec-btn:hover{
+    box-shadow: 
+        inset 4px 4px 10px rgba(255, 255, 255, 0.5),
+        inset -4px -4px 10px rgba(0, 0, 0, 0.3);
+} */
+
+
+/*About Section*/
+
+.aboutsec{
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 2rem;
+
+}
+
+.aboutsec-left{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aboutsec-title{
+    width: 460px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 4.5rem;
+    flex-wrap: wrap;
+}
+
+.sec-title{
+    width:100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.sec-titletext{
+    font-family: var(--staatliches);
+    font-size: 4rem;
+}
+
+.aboutsec-title-mob{
+    width: auto;
+}
+
+.sec-partylogo{
+    width: 4rem;
+}
+
+.aboutsec-socialmedialinks{
+    display: auto;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    filter: grayscale(1);
+    transition: 0.5s;
+}
+.aboutsec-socialmedialinks:hover{
+    filter: grayscale(0);
+    transition: 0.5s;
+}
+
+.socialmedia-icon img{
+    width: 2rem;
+}
+
+.aboutsec-subtitle{
+    width: 440px;
+    font-size: 1.5rem;
+    text-align: justify;
+    color:var(--green2);
+
+}
+
+.aboutsec-img{
+    height: 420px;
+}
+
+
+
+/*Constituency section*/
+
+
+.consec{
+    width: 910px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.sec-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 1rem;
+}
+
+.consec-first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-info{
+    width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+    padding: 1rem;
+    background-color: var(--green3);
+    border-radius: 1rem;
+
+}
+
+.consec-infolabel{
+    font-size: 1rem;
+    color: var(--white1);
+    font-weight: 600;
+}
+
+.consec-infotext{
+    font-size: 2.5rem;
+    font-family: var(--staatliches);
+    color: var(--white1);
+}
+
+.consec-map{
+width: 310px;
+border-radius: 1rem;
+}
+
+.consec-third{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+     height: auto;
+}
+
+.consec-thirdsubs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.consec-thirdsub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.consec-info1{
+    width: 115px;
+padding: 1rem ;
+}
+.consec-info3{
+    width: 280;
+    height: 265px;
+padding: 1rem;
+}
+.consec-img{
+    width:250px;
+}
+
+
+
+/*Poll Promises*/
+
+.pollsec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pollpromises-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.pollpromises-card{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    background-color: var(--white1);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.pollpromises-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.pollpromisesno{
+    background-color: var(--green3);
+    color: var(--white1);
+    padding: 0.5rem 1rem;
+    font-size: 2rem;
+    font-family: var(--staatliches);
+    border-radius: 0.5rem;
+}
+
+.pollpromisestext{
+    font-size: 1.2rem;
+    color: var(--black3);
+    font-weight: 500;
+}
+
+/*Article Card*/
+
+.articlesec{
+    /* width: 80%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-card{
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.article-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.article-img{
+    width: 200px;
+    border-radius: 1rem;
+}
+
+.article-text{
+font-size: 1.2rem;
+color: var(--black3);
+font-weight: 500;
+}
+
+.third-btn{
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--green3);
+    border-radius: 0.5rem;
+    text-decoration: none;
+    background:var(--white1);
+    border: 1px solid var(--green3);
+     transition: 0.5s;
+}
+
+.third-btn:hover{
+    transition: 0.5s;
+    color: var(--white1);
+    background-color: var(--green3);
+}
+
+/*Youtube Section*/
+
+.youtubesec-en{
+    width: 980px;
+    height: 600px;
+}
+
+
+
+/*Videos Section*/
+
+.videosec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.video-card{
+    width: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    transition: 0.5s;
+}
+
+.video-card:hover{
+    -webkit-box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                        0px 16px 13px 3px rgba(92,92,92,0.1); 
+    box-shadow: 0px 0px 7px 3px rgba(147, 147, 147,0.1), 
+                0px 16px 13px 3px rgba(92, 92, 92, 0.1);
+    transition: 0.5s;
+}
+
+.video-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 240px;
+    height: 160px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center;    
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.video-btn:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 240px;
+    height: 160px;
+    /* background: linear-gradient(180deg,rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.5) 100%), 
+                url(../assests/videos1.png); */
+    background-repeat: no-repeat;
+    background-size: cover;         
+    background-position: center; 
+    border-radius: 1rem;
+    transition: 0.5s;
+}
+
+.playicon{
+    scale: 0.9;
+    transition: 0.5s;
+}
+
+.video-btn:hover .playicon{
+    scale: 1.1;
+    transition: 0.5s;
+}
+
+.shorts-btn{
+    width: 240px;
+    height: 420px;
+}
+
+.shorts-btn:hover{
+    width: 240px;
+    height: 420px;
+}
+
+
+/*Achievement Section*/
+
+.achievement-en{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.achievement-sec-first{
+    width: 450px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.third-btn-ext{
+    width: 90%;
+    font-family: var(--staatliches);
+    font-size:2rem
+}
+
+
+/*Manifesto*/
+.manifestosec{
+     width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--white1);
+    border: 1px solid var(--grey1);
+    border-radius: 1rem;
+}
+
+.manifestoimg{
+    width: 380px
+}
+
+.manifesto-content{
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.manifesto-title{
+    font-family: var(--staatliches);
+    font-size: 2.5rem;
+
+}
+
+.manifesto-subtext{
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--black3);
+    text-align: center;
+}
+
+.primary-btn-ext{
+    width: 340px;
+    margin-top: 1rem;
+}
+
+.footer{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 0.5rem;
+    border-radius: 1rem;
+    /* margin-bottom: 2rem; */
+}
+
+.footer-btns{
+    display: none;
+}
+
+.footerlogo{
+    margin-left: 0px;
+}
+
+
+/*For Tamil Page*/
+
+/*Navbar Section Tamil*/
+.navlogo-candidatename-ta{
+    font-family: var(--anektamil);
+    color: var(--white1);
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+.navbar-btn5-ta{
+    display: none;
+}
+
+/*Hero Section Tamil*/
+
+/* .herosec-ta{
+    margin-top: 5rem;
+} */
+
+.herosec-right{
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap:200px;
+}
+
+.herosec-title-ta{
+    color: var(--black1);
+    font-size: 4rem;
+    font-weight: 900;
+    font-family: var(--anektamil);
+    line-height: 4rem;
+}
+
+.herosec-subtitle-ta{
+    color: var(--green2);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.primary-btntext-ta{
+    color: var(--white1);
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+/*About Section Tamil*/
+ .sec-partylogo-ta{
+    width: 48px;
+}
+
+
+.sec-titletext-ta{
+    font-family: var(--anektamil);
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.aboutsec-left-ta{
+    justify-content: center;
+}
+
+.aboutsec-subtitle-ta{
+    font-size: 1.5rem;
+    text-align: left;
+    color:var(--green2);
+
+}
+
+/*Consistuency Section Tamil*/
+
+.consec-infotext-ta{
+    font-size: 1.5rem;
+    font-family: var(--anektamil);
+}
+
+.consec-first-ta{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    height: auto;
+}
+
+.consec-map-ta{
+border-radius: 1rem;
+height: 210px;
+}
+
+.consec-img-ta{
+width: 250px;
+}
+
+/*Achievement Tamil*/
+
+.third-btn-ext-ta{
+    width: 90%;
+    font-family: var(--anektamil);
+    font-size:1.5rem;
+    font-weight:900;
+}
+
+/*Manifesto Tamil*/
+.manifesto-title-ta{
+    font-family: var(--anektamil);
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.primary-btn-ext-text-ta{
+    font-size: 1rem;
+}
+
+.footer-text-ta{
+    font-size: 0.6rem;
+}
+
+
+    /* .aboutsec{
+        display: none;
+    }
+     */
+
+    /* .pollsec{
+        display: none;
+    } */
+
+    /* .articlesec{
+        display: none;
+    } */
+
+    /* .videosec{
+        display: none;
+    } */
+   
+
+    /* .manifestosec{
+        display: none;
+    } */
+
+    /* .dummysec{
+        display: none;
+    } */
+}
+    </style>
+
+</head>
+<body>
+    <div class="tamil-container">
+        <!--Navbar Mobile-->
+         <div class="navbar-mob">
+            <div class="navbar-upper-mobile">
+                <div class="navlogo-mob">
+                    <img class="navlogo-partylogo-mob" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                    <p class="navlogo-candidatename-mob navlogo-candidatename-mob-ta">எஸ்.கதிரவன்</p>
+                </div>
+                <img class="navbar-mobile-open" src="https://media.dinamani.com/dinamani/2026-04-13/4tk6y7k8/menu-color-icon.svg" alt="">
+                <img class="navbar-mobile-close navbar-mob-hide" src="https://media.dinamani.com/dinamani/2026-04-13/kqa35t91/close-color-icon.svg" alt="">
+            </div>
+            <div class="navbar-btns-mob navbar-mob-hide">
+                <a class="navbar-btn-mob navbar-btn1-mob" href="#herosec-ta">முகப்பு</a>
+                <a class="navbar-btn-mob navbar-btn2-mob" href="#aboutsec-ta">என்னை பற்றி</a>
+                <a class="navbar-btn-mob navbar-btn3-mob" href="#consec-ta">தொகுதி</a>
+                <a class="navbar-btn-mob navbar-btn4-mob" href="#achievement-ta">சாதனைகள்</a>
+                <a class="navbar-btn-mob navbar-btn5-mob" href="#manifestosec-ta">தேர்தல் அறிக்கை</a>
+                <!--Language Switcher-->
+                <div class="lang-switch-container">
+                    <span class="lang-label">English</span>
+                    <label class="switch">
+                        <input type="checkbox" class="lang-check" id="langToggle2">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label">தமிழ்</span>
+                </div>
+            </div>
+        </div>
+        <!-- <p class="navbar-mob-dummy">code by dhanushgopi</p> -->
+        <!--Navbar for Web-->
+        <div class="navbar">
+            <div class="navlogo">
+                <img class="navlogo-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                <p class="navlogo-candidatename navlogo-candidatename-ta">எஸ்.கதிரவன்</p>
+            </div>
+            <div class="navbar-btns">
+                <a class="navbar-btn navbar-btn3" href="#consec-ta">தொகுதி</a>
+                <a class="navbar-btn navbar-btn4" href="#achievement-ta">சாதனைகள்</a>
+                <a class="navbar-btn navbar-btn5 navbar-btn5-ta " href="#manifestosec-ta">தேர்தல் அறிக்கை</a>
+                <!--Language Switcher-->
+                <div class="lang-switch-container">
+                    <span class="lang-label">English</span>
+                    <label class="switch">
+                        <input type="checkbox" class="lang-check" id="langToggle2">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label">தமிழ்</span>
+                </div>
+            </div>
+            <!-- <img class="navpartylogo" src="./assests/Party Logo.png" alt=""> -->
+        </div>
+        <!--Hero Section for Web-->
+        <div id="herosec-ta" class="herosec herosec-ta">
+            <img class="herosec-left herosec-img" src="https://media.dinamani.com/dinamani/2026-04-13/q9t73sci/kathiravan-hero.jpeg" alt="">
+            <div class="herosec-right">
+                <div class="partyleaders">
+                    <img class="partyleader partyleader4" src="https://media.dinamani.com/dinamani/2026-04-13/2qdqa7c0/Kalaingar-Hero.png" alt="">
+                    <img class="partyleader partyleader3" src="https://media.dinamani.com/dinamani/2026-04-13/8bv7co0g/Stalin-Hero.png" alt="">
+                    <img class="partyleader partyleader2" src="https://media.dinamani.com/dinamani/2026-04-13/wgnmybar/Udaya-Hero.png" alt="">
+                    <img class="partyleader partyleader1" src="https://media.dinamani.com/dinamani/2026-04-13/ghc6iion/Nehru-Hero.png" alt="">
+                </div>
+                <div class="herosec-content">
+                    <h1 class="herosec-title herosec-title-ta">எஸ்.கதிரவன்</h1>
+                    <p class="herosec-subtitle herosec-subtitle-ta"> #ஸ்டாலின் தொடரட்டும், தமிழ்நாடு வெல்லட்டும்</p>
+                    <div class="herosec-btns">
+                        <a href="#consec-ta" class="primary-btn">
+                            <img class="primary-btnlogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                            <p class="primary-btntext primary-btntext-ta" >கதிரவனுக்கு வாக்களியுங்கள்</p>
+                        </a>
+                        <!-- <a href="" class="sec-btn">Poll Promises</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--About Section-->
+        <div id="aboutsec-ta" class="aboutsec">
+            <div class="aboutsec-left aboutsec-left-ta">
+                <div class="aboutsec-title">
+                    <div class="sec-title aboutsec-title-mob">
+                        <img class="sec-partylogo sec-partylogo-ta " src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                        <h2 class="sec-titletext sec-titletext-ta">என்னை பற்றி</h2>
+                    </div>
+                    <div class="aboutsec-socialmedialinks">
+                        <a class="socialmedia-icon socialmedia-icon2" href="https://www.facebook.com/skathiravandmk"><img src="https://media.dinamani.com/dinamani/2026-04-13/teyhl3aa/fb-color-icon.svg" alt=""></a>
+                        <a class="socialmedia-icon socialmedia-icon3" href="https://www.instagram.com/mannachanallur_s.kathiravan"><img src="https://media.dinamani.com/dinamani/2026-04-13/45g3519d/ig-color-icon.svg" alt=""></a>
+                    </div>
+                </div>
+                <p class="aboutsec-subtitle aboutsec-subtitle-ta">மண்ணச்சநல்லூர் தொகுதியின் வளர்ச்சிக்காக உழைக்கும் எஸ். கதிரவன், விவசாயிகளின் நலன் மற்றும் நவீன தொழில் வளர்ச்சியை இணைக்கும் பாலமாகத் திகழ்கிறார். திமுக-வின் அர்ப்பணிப்புள்ள குரலாக, அடித்தட்டு மக்களின் முன்னேற்றம் மற்றும் நவீன உள்கட்டமைப்பை இலக்காகக் கொண்டு, அடுத்த தலைமுறைக்கான வளமான எதிர்காலத்தை உருவாக்கி வருகிறார்.</p>
+            </div>
+            <img class="aboutsec-img aboutsec-right" src="https://media.dinamani.com/dinamani/2026-04-13/vrcl0lh3/kathiravan-about.png" alt="">
+        </div>
+        <!--Constituency Section-->
+        <div id="consec-ta" class="consec consec-ta">
+            <div class="sec-title">
+                <img class="sec-partylogo sec-partylogo-ta" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext sec-titletext-ta">தொகுதி</h2>
+            </div>
+            <div class="sec-content">
+                <div class="consec-first consec-first-ta">
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">தொகுதி</p>
+                        <h3 class="consec-infotext consec-infotext-ta">மண்ணச்சநல்லூர்</h3>
+                    </div>
+                    <iframe class="consec-map consec-map-ta" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31341.671990862666!2d78.69819363248644!3d10.909693755844447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baaf7aa54d764cf%3A0x35d8fe769687a487!2sManachanallur%2C%20Tamil%20Nadu%20621005!5e0!3m2!1sen!2sin!4v1775547043986!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">மாவட்டம்</p>
+                        <h3 class="consec-infotext consec-infotext-ta">திருச்சிராப்பள்ளி</h3>
+                    </div>
+                </div>
+                <img class="consec-img consec-img-ta" src="https://media.dinamani.com/dinamani/2026-04-13/k4xuyugn/DMKTamilnadu.png" alt="">
+                <div class="consec-third consec-third-ta">
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">மொத்த வாக்காளர்கள்</p>
+                        <h3 class="consec-infotext consec-infotext-ta">2,34,217</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">ஆண்கள்</p>
+                        <h3 class="consec-infotext consec-infotext-ta">1,13,256</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">பெண்கள்</p>
+                        <h3 class="consec-infotext consec-infotext-ta">1,20,924</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">மூ.பாலினத்தவர்</p>
+                        <h3 class="consec-infotext consec-infotext-ta">37</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Youtube Video-->
+        <iframe class="youtubesec-en" width="65%" height="720px" src="https://www.youtube.com/embed/3J8Lbc47MO4?si=1iuc-I48r1Nl_ta9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <!--Poll Promises Section-->
+        <!-- <div id="pollsec-en" class="pollsec">
+            <div class="sec-title">
+                <img class="sec-partylogo" src="./assests/Party Logo.png" alt="">
+                <h2 class="sec-titletext">POLL PROMISES</h2>
+            </div>
+            <div class="sec-content">
+                <div class="pollpromises-content">
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">1</p>
+                        <p class="pollpromisestext">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">2</p>
+                        <p class="pollpromisestext">Free bus travel for men on ordinary town and ghat buses across the state.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">3</p>
+                        <p class="pollpromisestext">Three free cooking gas cylinders per year for all rice-drawing ration cardholders.</p>
+                    </div>
+                </div>
+                <div class="pollpromises-content">
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">4</p>
+                        <p class="pollpromisestext">₹10,000 one-time  assistance for every family to offset inflation and tax hikes.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">5</p>
+                        <p class="pollpromisestext">Unemployment allowance of ₹2,000 per month for graduates and ₹1,000 for 12th-grade passes.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">6</p>
+                        <p class="pollpromisestext">Complete waiver of edu loans drawn by students from banks and cooperative societies.</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <!--Article Section-->
+        <div id="articlesec-ta" class="articlesec">
+             <div class="sec-title">
+                <img class="sec-partylogo sec-partylogo-ta" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext sec-titletext-ta">புகைப்படங்கள்</h2>
+            </div>
+            <div class="sec-content">
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/zpb8g5kw/SKPhoto-1.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/i2qu845t/SKPhoto-2.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://images.assettype.com/dinamani/2026-04-13/hq41pj21/SKPhoto-3.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/ol54xta8/SKPhoto-4.jpeg" alt="" srcset="">
+                </div>
+            </div>
+            <div class="sec-content">
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/qkl2sbxj/SKPhoto-5.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/omfdhkr5/SKPhoto-6.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/m6hvzacq/Photo-7.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/k14ivglj/SKPhoto-8.jpeg" alt="" srcset="">
+                </div>
+            </div>
+        </div>
+        <!--Videos Section-->
+        <!-- <div id="videosec-ta" class="videosec">
+             <div class="sec-title">
+                <img class="sec-partylogo sec-partylogo-ta" src="./assests/Party Logo.png" alt="">
+                <h2 class="sec-titletext sec-titletext-ta">காணொளிகள்</h2>
+            </div>
+            <div class="sec-content">
+                <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">மகளிர் ‘குல விளக்கு’ திட்டம்</p>
+                </div>
+                 <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">மகளிர் ‘குல விளக்கு’ திட்டம்</p>
+                </div>
+                 <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">மகளிர் ‘குல விளக்கு’ திட்டம்</p>
+                </div>
+            </div>
+        </div> -->
+        <div id="achievement-ta" class="achievement-en">
+            <div class="sec-title">
+                <img class="sec-partylogo sec-partylogo-ta" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext sec-titletext-ta">சாதனைகள்</h2>
+            </div>
+            <div class="sec-content">
+                <div class="achievement-sec-first">
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1ScQrVbt6zIjt5RiQBL1hDpDa0XiZh3GP/view">சுக்காம்பட்டி</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/16L6uN4VDMp9UFh3zFzfUOaxr6iRCKqMz/view?usp=drive_link">பேரூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1jCfLYFiMLfi1SkEYDjQZBEHpWmIwy4E8/view?usp=sharing">ஜெயகொண்டான்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1Jx_7SPBa4CKgS9wUhKHE0jBzv7YtdM_a/view?usp=sharing">கரட்டாம்பட்டி</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1MKSGq0vet2_tMZtkMlmZH48NvzpZtc3d/view?usp=sharing">திண்ணனூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/11zXGDswG2a0Fq4J954aYqcx144bWT7uQ/view?usp=drive_link">திருத்தியமலை</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1ENxGV1lZMBlyoxu88ZEcwa3n2DxEYq_2/view?usp=sharing">காட்டுக்குளம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1Hkhin7jonhsOQlB0jsByg229vvDvhaVS/view?usp=sharing">புலிவலம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1Ufnf4f2zSZPh6cRwWLC-N8Hsph_ZIwvS/view?usp=sharing">தின்னகோணம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1A1dyxnJYpSLfhW9N6syvedHoU-1iNIPc/view?usp=drive_link">சித்தாம்பூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1MiG6qGHlfYfYbDkM3uZIrrAFUgiHuiXd/view?usp=sharing">மங்கலம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1aNucZ4aRQc0-vjZi-tqypLEyj9Sml4yw/view?usp=sharing">வேங்கை மண்டலம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1_yTJsL7b9nZGZ3Mp17pm1Obx51ZSopue/view?usp=sharing">திருத்தலையூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1zVOfaT6NVGdZFJArVxdgFInAJzoV8YPg/view?usp=sharing">வெளியனூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1VxmgqJqiotmDWUx-XG4E-yXazsWN91eq/view?usp=drive_link">T.புதுப்பட்டி</a>
+                </div>
+                <div class="achievement-sec-first achievement-sec-secondary">
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1NMyiDfV-zsuJjiaaFQjr10CQ072KFeGI/view?usp=sharing">சாத்தனூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1kM6Kk1z3msNaNj9LQaoo5eUGQHEthtsy/view?usp=sharing">நெய்வேலி</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1pJTv-ussCqOZEsbNOwYCTV-rlYn7eTx_/view?usp=sharing">மூவானுர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/12BQP7yIwXnWlfo9vlZg_e8rOunz5uo_X/view?usp=sharing">பெரமங்கலம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1J9GtfGvDSiq-fZ6166D3l4IP6hb8AXmp/view?usp=sharing">மண்பறை</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1d_0DMNWP8gNR-JzCqGu1lhWTM-JHMAwh/view?usp=sharing">கொடுந்துறை</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1BG1JyUks_jyZMC8_rmBC_9ZqI347E4PG/view?usp=sharing">ஏவூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1Xkow_XOvBnLd8ScpR3fOPC7kOHf3D9Fp/view?usp=sharing">குணசீலம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/19H62QJNJSpbIDxlu0LHd0-efFbDLoJMs/view?usp=sharing">அய்யம்பாளையம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1mqGaiii-xJoE4-ClRKpgF7S2ggKGVP6n/view?usp=sharing">ஆமூர்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1ABANxTcnW100TdJnuOi3_5flmvPampYh/view?usp=sharing">மண்ணச்சநல்லூர் மேற்கு</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1egKt4TSJN3G-L0O7dMz9b0YKwEJF1V4D/view?usp=sharing">மண்ணச்சநல்லூர் கிழக்கு</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1SZQae-_ZfkZdz-KXbwZ2iEVc7KZ0QRzU/view?usp=sharing">மண்ணச்சநல்லூர்  மத்தியம்</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/10Dyt0dwYcrknpkTx85LEGkGJJ2ZS0Y5V/view?usp=sharing">மண்ணச்சநல்லூர் பேரூராட்சி</a>
+                    <a class="third-btn third-btn-ext third-btn-ext-ta" href="https://drive.google.com/file/d/1TMuB81ulSchg2lBCKgxpUuTlBXt2L9i2/view?usp=sharing">கோமங்கலம்</a>
+                </div>
+            </div>
+        </div>
+        <!--Shorts Section-->
+        <div id="shortssec-en" class="videosec shortssec">
+             <div class="sec-title">
+                <img class="sec-partylogo sec-partylogo-ta" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext sec-titletext-ta">ரீல்ஸ்</h2>
+            </div>
+            <div class="sec-content">
+                <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DXCAotNDrr_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                        <div class="video-btn shorts-btn shorts-btn1 ">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+                 <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DW8zNZ_DnQp/?igsh=c2Jjcmg3eDFrNnhj">
+                        <div class="video-btn shorts-btn shorts-btn2">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+                 <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DXBKNkvjhTr/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                        <div class="video-btn shorts-btn shorts-btn3">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+            </div>
+        </div>
+        <!--Manifesto Section-->
+        <div id="manifestosec-ta" class="manifestosec">
+            <img class="manifestoimg" src="https://media.dinamani.com/dinamani/2026-04-13/egn0x3uj/dmkmanifestoimage.png" alt="">
+            <div class="manifesto-content">
+                <h3 class="manifesto-title manifesto-title-ta">தேர்தல் அறிக்கையை பதிவிறக்கம் செய்க</h3>
+                <p class="manifesto-subtext">திமுக-வின் தேர்தல் அறிக்கையைப் பற்றி மேலும் அறிய கீழே உள்ள பொத்தானைக் கிளிக் செய்யவும்.</p>
+                <a href="https://dmksite.blob.core.windows.net/prod-dmk-strapi-replica/assets/DMK_Manifesto_2026_d601f15181" class="primary-btn primary-btn-ext primary-btn-ext-ta">
+                    <img class="primary-btnlogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                    <p class="primary-btntext primary-btn-ext-text-ta" >தேர்தல் அறிக்கை</p>
+                </a>
+            </div>
+        </div>
+        <!--Footer for Web-->
+        <div id="footer-ta" class="navbar footer">
+            <div class="navlogo footerlogo">
+                <img class="navlogo-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                <p class="navlogo-candidatename navlogo-candidatename-ta navlogo-candidatename-mob-ta">எஸ்.கதிரவன்</p>
+            </div>
+            <div class="navbar-btns footer-btns">
+                <a class="navbar-btn navbar-btn1" href="#herosec-ta">முகப்பு</a>
+                <a class="navbar-btn navbar-btn2" href="#aboutsec-ta">என்னை பற்றி</a>
+                <a class="navbar-btn navbar-btn3" href="#consec-ta">தொகுதி</a>
+                <a class="navbar-btn navbar-btn4" href="#achievement-ta">சாதனைகள்</a>
+                <a class="navbar-btn navbar-btn5" href="#manifestosec-ta">திமுக தேர்தல் அறிக்கை</a>
+            </div>
+            <p class="footer-text footer-text-ta">பொறுப்புத் துறப்பு: இது ஒரு சந்தைப்படுத்தல் முயற்சி.</p>
+        </div>
+        <!--Dummy Section-->
+        <!-- <p class="navbar-mob-dummy">code by dhanushgopi</p> -->
+    </div>
+    <div class="container cont-hides">
+        <!--Navbar Mobile-->
+         <div class="navbar-mob">
+            <div class="navbar-upper-mobile">
+                <div class="navlogo-mob">
+                    <img class="navlogo-partylogo-mob" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                    <p class="navlogo-candidatename-mob">S.KATHIRAVAN</p>
+                </div>
+                <img class="navbar-mobile-open" src="https://media.dinamani.com/dinamani/2026-04-13/4tk6y7k8/menu-color-icon.svg" alt="">
+                <img class="navbar-mobile-close navbar-mob-hide" src="https://media.dinamani.com/dinamani/2026-04-13/kqa35t91/close-color-icon.svg" alt="">
+            </div>
+            <div class="navbar-btns-mob navbar-mob-hide">
+                <a class="navbar-btn-mob navbar-btn1-mob" href="#herosec-en">Home</a>
+                <a class="navbar-btn-mob navbar-btn2-mob" href="#aboutsec-en">About</a>
+                <a class="navbar-btn-mob navbar-btn3-mob" href="#consec-en">Constituency</a>
+                <a class="navbar-btn-mob navbar-btn4-mob" href="#achievement-en">Achievement</a>
+                <a class="navbar-btn-mob navbar-btn5-mob" href="#manifestosec-en">Manifesto</a>
+                <!--Language Switcher-->
+                <div class="lang-switch-container">
+                    <span class="lang-label">English</span>
+                    <label class="switch">
+                        <input type="checkbox" class="lang-check" id="langToggle1">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label">தமிழ்</span>
+                </div>
+            </div>
+        </div>
+        <!-- <p class="navbar-mob-dummy">code by dhanushgopi</p> -->
+        <!--Navbar for Web-->
+        <div class="navbar">
+            <div class="navlogo">
+                <img class="navlogo-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                <p class="navlogo-candidatename">S.KATHIRAVAN</p>
+            </div>
+            <div class="navbar-btns">
+                <a class="navbar-btn navbar-btn3" href="#consec-en">Constituency</a>
+                <a class="navbar-btn navbar-btn4" href="#achievement-en">Achievement</a>
+                <a class="navbar-btn navbar-btn5" href="#manifestosec-en">Manifesto</a>
+                <!--Language Switcher-->
+                <div class="lang-switch-container">
+                    <span class="lang-label">English</span>
+                    <label class="switch">
+                        <input type="checkbox" class="lang-check" id="langToggle1">
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label">தமிழ்</span>
+                </div>
+            </div>
+            <!-- <img class="navpartylogo" src="./assests/Party Logo.png" alt=""> -->
+        </div>
+        <!--Hero Section for Web-->
+        <div id="herosec-en" class="herosec">
+            <img class="herosec-left herosec-img" src="https://media.dinamani.com/dinamani/2026-04-13/q9t73sci/kathiravan-hero.jpeg" alt="">
+            <div class="herosec-right herosec-right-en">
+                <div class="partyleaders">
+                    <img class="partyleader partyleader4" src="https://media.dinamani.com/dinamani/2026-04-13/2qdqa7c0/Kalaingar-Hero.png" alt="">
+                    <img class="partyleader partyleader3" src="https://media.dinamani.com/dinamani/2026-04-13/8bv7co0g/Stalin-Hero.png" alt="">
+                    <img class="partyleader partyleader2" src="https://media.dinamani.com/dinamani/2026-04-13/wgnmybar/Udaya-Hero.png" alt="">
+                    <img class="partyleader partyleader1" src="https://media.dinamani.com/dinamani/2026-04-13/ghc6iion/Nehru-Hero.png" alt="">
+                </div>
+                <div class="herosec-content">
+                    <h1 class="herosec-title">S.KATHIRAVAN</h1>
+                    <p class="herosec-subtitle">#Stalin Thodarattum, Tamil Nadu Vellattum</p>
+                    <div class="herosec-btns">
+                        <a href="#consec-en" class="primary-btn">
+                            <img class="primary-btnlogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                            <p class="primary-btntext" >Vote for S.KATHIRAVAN</p>
+                        </a>
+                        <!-- <a href="" class="sec-btn">Poll Promises</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--About Section-->
+        <div id="aboutsec-en" class="aboutsec">
+            <div class="aboutsec-left">
+                <div class="aboutsec-title">
+                    <div class="sec-title aboutsec-title-mob">
+                        <img class="sec-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                        <h2 class="sec-titletext">ABOUT</h2>
+                    </div>
+                    <div class="aboutsec-socialmedialinks">
+                        <a class="socialmedia-icon socialmedia-icon2" href="https://www.facebook.com/skathiravandmk"><img src="https://media.dinamani.com/dinamani/2026-04-13/teyhl3aa/fb-color-icon.svg" alt=""></a>
+                        <a class="socialmedia-icon socialmedia-icon3" href="https://www.instagram.com/mannachanallur_s.kathiravan"><img src="https://media.dinamani.com/dinamani/2026-04-13/45g3519d/ig-color-icon.svg" alt=""></a>
+                    </div>
+                </div>
+                <p class="aboutsec-subtitle">S. Kathiravan is a transformative leader for Manachanallur, bridging the gap between grassroots agricultural roots and high-impact business vision. Representing a vital constituency home to the sacred Samayapuram Temple and the state’s rice milling hub, he is driving a future defined by industrial growth and modern infrastructure. As a dedicated voice of the DMK, Kathiravan puts people first, architecting a legacy of inclusive development and prosperity for the next generation.</p>
+            </div>
+            <img class="aboutsec-img aboutsec-right" src="https://media.dinamani.com/dinamani/2026-04-13/vrcl0lh3/kathiravan-about.png" alt="">
+        </div>
+        <!--Constituency Section-->
+        <div id="consec-en" class="consec">
+            <div class="sec-title">
+                <img class="sec-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext">CONSTITUENCY</h2>
+            </div>
+            <div class="sec-content">
+                <div class="consec-first">
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">CONSTITUENCY</p>
+                        <h3 class="consec-infotext">Mannachanallur</h3>
+                    </div>
+                    <iframe class="consec-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31341.671990862666!2d78.69819363248644!3d10.909693755844447!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baaf7aa54d764cf%3A0x35d8fe769687a487!2sManachanallur%2C%20Tamil%20Nadu%20621005!5e0!3m2!1sen!2sin!4v1775547043986!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">DISTRICT</p>
+                        <h3 class="consec-infotext">Thiruchirappalli</h3>
+                    </div>
+                </div>
+                <img class="consec-img" src="https://media.dinamani.com/dinamani/2026-04-13/k4xuyugn/DMKTamilnadu.png" alt="">
+                <div class="consec-third">
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">TOTAL VOTERS</p>
+                        <h3 class="consec-infotext">2,34,217</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">MALE</p>
+                        <h3 class="consec-infotext">1,13,256</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">FEMALE</p>
+                        <h3 class="consec-infotext">1,20,924</h3>
+                    </div>
+                    <div class="consec-info consec-info2">
+                        <p class="consec-infolabel">TRANSGENDER</p>
+                        <h3 class="consec-infotext">37</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Youtube Video-->
+        <iframe class="youtubesec-en" width="65%" height="720px" src="https://www.youtube.com/embed/3J8Lbc47MO4?si=1iuc-I48r1Nl_ta9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <!--Poll Promises Section-->
+        <!-- <div id="pollsec-en" class="pollsec">
+            <div class="sec-title">
+                <img class="sec-partylogo" src="./assests/Party Logo.png" alt="">
+                <h2 class="sec-titletext">POLL PROMISES</h2>
+            </div>
+            <div class="sec-content">
+                <div class="pollpromises-content">
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">1</p>
+                        <p class="pollpromisestext">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">2</p>
+                        <p class="pollpromisestext">Free bus travel for men on ordinary town and ghat buses across the state.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">3</p>
+                        <p class="pollpromisestext">Three free cooking gas cylinders per year for all rice-drawing ration cardholders.</p>
+                    </div>
+                </div>
+                <div class="pollpromises-content">
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">4</p>
+                        <p class="pollpromisestext">₹10,000 one-time  assistance for every family to offset inflation and tax hikes.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">5</p>
+                        <p class="pollpromisestext">Unemployment allowance of ₹2,000 per month for graduates and ₹1,000 for 12th-grade passes.</p>
+                    </div>
+                    <div class="pollpromises-card pollpromises-card1">
+                        <p class="pollpromisesno">6</p>
+                        <p class="pollpromisestext">Complete waiver of edu loans drawn by students from banks and cooperative societies.</p>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+        <!--Article Section-->
+        <div id="articlesec-en" class="articlesec">
+             <div class="sec-title">
+                <img class="sec-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext">PHOTOS</h2>
+            </div>
+            <div class="sec-content">
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/zpb8g5kw/SKPhoto-1.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/i2qu845t/SKPhoto-2.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://images.assettype.com/dinamani/2026-04-13/hq41pj21/SKPhoto-3.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/ol54xta8/SKPhoto-4.jpeg" alt="" srcset="">
+                </div>
+            </div>
+            <div class="sec-content">
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/qkl2sbxj/SKPhoto-5.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/omfdhkr5/SKPhoto-6.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/m6hvzacq/Photo-7.jpeg" alt="" srcset="">
+                </div>
+                <div class="article-card">
+                        <img class="article-img" src="https://media.dinamani.com/dinamani/2026-04-13/k14ivglj/SKPhoto-8.jpeg" alt="" srcset="">
+                </div>
+            </div>
+        </div>
+        <!--Videos Section-->
+        <!-- <div id="videosec-en" class="videosec">
+             <div class="sec-title">
+                <img class="sec-partylogo" src="./assests/Party Logo.png" alt="">
+                <h2 class="sec-titletext">Videos</h2>
+            </div>
+            <div class="sec-content">
+                <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p>
+                </div>
+                 <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p>
+                </div>
+                 <div class="video-card">
+                    <a href="">
+                        <div class="video-btn">
+                            <img class="playicon" src="./assests/playicon.svg" alt="">
+                        </div>
+                    </a>
+                        <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p>
+                </div>
+            </div>
+        </div> -->
+        <div id="achievement-en" class="achievement-en">
+            <div class="sec-title">
+                <img class="sec-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext">Achievements</h2>
+            </div>
+            <div class="sec-content">
+                <div class="achievement-sec-first">
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1ScQrVbt6zIjt5RiQBL1hDpDa0XiZh3GP/view">Sukkampatti</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/16L6uN4VDMp9UFh3zFzfUOaxr6iRCKqMz/view?usp=drive_link">Perur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1jCfLYFiMLfi1SkEYDjQZBEHpWmIwy4E8/view?usp=sharing">Jayankondan</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1Jx_7SPBa4CKgS9wUhKHE0jBzv7YtdM_a/view?usp=sharing">Karattampatty</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1MKSGq0vet2_tMZtkMlmZH48NvzpZtc3d/view?usp=sharing">Thinanur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/11zXGDswG2a0Fq4J954aYqcx144bWT7uQ/view?usp=drive_link">Thiruthiyamalai</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1ENxGV1lZMBlyoxu88ZEcwa3n2DxEYq_2/view?usp=sharing">Kattakulam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1Hkhin7jonhsOQlB0jsByg229vvDvhaVS/view?usp=sharing">Pulivalam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1Ufnf4f2zSZPh6cRwWLC-N8Hsph_ZIwvS/view?usp=sharing">Thinakonam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1A1dyxnJYpSLfhW9N6syvedHoU-1iNIPc/view?usp=drive_link">Sinthambur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1MiG6qGHlfYfYbDkM3uZIrrAFUgiHuiXd/view?usp=sharing">Mangalam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1aNucZ4aRQc0-vjZi-tqypLEyj9Sml4yw/view?usp=sharing">Vengaimandalam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1_yTJsL7b9nZGZ3Mp17pm1Obx51ZSopue/view?usp=sharing">Thiruthalaiyur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1zVOfaT6NVGdZFJArVxdgFInAJzoV8YPg/view?usp=sharing">Veliyanur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1VxmgqJqiotmDWUx-XG4E-yXazsWN91eq/view?usp=drive_link">T.Puthupatty</a>
+                </div>
+                <div class="achievement-sec-first achievement-sec-secondary">
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1NMyiDfV-zsuJjiaaFQjr10CQ072KFeGI/view?usp=sharing">Sathanur</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1kM6Kk1z3msNaNj9LQaoo5eUGQHEthtsy/view?usp=sharing">Neiveli</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1pJTv-ussCqOZEsbNOwYCTV-rlYn7eTx_/view?usp=sharing">Muvanoor</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/12BQP7yIwXnWlfo9vlZg_e8rOunz5uo_X/view?usp=sharing">Peramangalam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1J9GtfGvDSiq-fZ6166D3l4IP6hb8AXmp/view?usp=sharing">Manbarai</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1d_0DMNWP8gNR-JzCqGu1lhWTM-JHMAwh/view?usp=sharing">Kodunthurai</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1BG1JyUks_jyZMC8_rmBC_9ZqI347E4PG/view?usp=sharing">Evoor</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1Xkow_XOvBnLd8ScpR3fOPC7kOHf3D9Fp/view?usp=sharing">Gunaseelam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/19H62QJNJSpbIDxlu0LHd0-efFbDLoJMs/view?usp=sharing">Ayampalaym</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1mqGaiii-xJoE4-ClRKpgF7S2ggKGVP6n/view?usp=sharing">Amoor</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1ABANxTcnW100TdJnuOi3_5flmvPampYh/view?usp=sharing">Mannachanallur West</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1egKt4TSJN3G-L0O7dMz9b0YKwEJF1V4D/view?usp=sharing">Mannachanallur East</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1SZQae-_ZfkZdz-KXbwZ2iEVc7KZ0QRzU/view?usp=sharing">Mannachanallur Mathiyam</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/10Dyt0dwYcrknpkTx85LEGkGJJ2ZS0Y5V/view?usp=sharing">Mannachanallur Perthci</a>
+                    <a class="third-btn third-btn-ext " href="https://drive.google.com/file/d/1TMuB81ulSchg2lBCKgxpUuTlBXt2L9i2/view?usp=sharing">Komangalam</a>
+                </div>
+            </div>
+        </div>
+        <!--Shorts Section-->
+        <div id="shortssec-en" class="videosec shortssec">
+             <div class="sec-title">
+                <img class="sec-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="">
+                <h2 class="sec-titletext">Shorts</h2>
+            </div>
+            <div class="sec-content">
+                <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DXCAotNDrr_/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                        <div class="video-btn shorts-btn shorts-btn1">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+                 <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DW8zNZ_DnQp/?igsh=c2Jjcmg3eDFrNnhj">
+                        <div class="video-btn shorts-btn shorts-btn2">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+                 <div class="video-card">
+                    <a href="https://www.instagram.com/reel/DXBKNkvjhTr/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==">
+                        <div class="video-btn shorts-btn shorts-btn3">
+                            <img class="playicon" src="https://media.dinamani.com/dinamani/2026-04-13/rgnrfhzx/play-color-icon.svg" alt="">
+                        </div>
+                    </a>
+                        <!-- <p class="article-text">₹2,000 monthly financial assistance for women-heads of every family (Kula Vilakku Thittam).</p> -->
+                </div>
+            </div>
+        </div>
+        <!--Manifesto Section-->
+        <div id="manifestosec-en" class="manifestosec">
+            <img class="manifestoimg" src="https://media.dinamani.com/dinamani/2026-04-13/egn0x3uj/dmkmanifestoimage.png" alt="">
+            <div class="manifesto-content">
+                <h3 class="manifesto-title">Download the Manifesto</h3>
+                <p class="manifesto-subtext">click the below button To know more about the DMK’s Manifesto</p>
+                <a href="https://dmksite.blob.core.windows.net/prod-dmk-strapi-replica/assets/DMK_Manifesto_2026_d601f15181" class="primary-btn primary-btn-ext">
+                    <img class="primary-btnlogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                    <p class="primary-btntext" >Download the Manifesto</p>
+                </a>
+            </div>
+        </div>
+        <!--Footer for Web-->
+        <div id="footer-en" class="navbar footer">
+            <div class="navlogo footerlogo">
+                <img class="navlogo-partylogo" src="https://media.dinamani.com/dinamani/2026-04-13/zve2mdg4/Party-Logo.png" alt="" srcset="">
+                <p class="navlogo-candidatename">S.KATHIRAVAN</p>
+            </div>
+            <div class="navbar-btns footer-btns">
+                <a class="navbar-btn navbar-btn1" href="#herosec-en">Home</a>
+                <a class="navbar-btn navbar-btn2" href="#aboutsec-en">About</a>
+                <a class="navbar-btn navbar-btn3" href="#consec-en">Constituency</a>
+                <a class="navbar-btn navbar-btn4" href="#achievement-en">Achievement</a>
+                <a class="navbar-btn navbar-btn5" href="#manifestosec-en">Manifesto</a>
+                <a class="navbar-btn navbar-btn6" href="#articlesec-en">Photos</a>
+            </div>
+            <p class="footer-text">Disclaimer - This is a marketing initiative.</p>
+        </div>
+        <!--Dummy Section-->
+        <!-- <p class="navbar-mob-dummy">code by dhanushgopi</p> -->
+    </div>
+    <script>
+        
+const openMenuBtns = document.querySelectorAll('.navbar-mobile-open');
+const closeMenuBtns = document.querySelectorAll('.navbar-mobile-close');
+
+
+openMenuBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const parentNav = btn.closest('.navbar-mob');
+        const menuLinks = parentNav.querySelector('.navbar-btns-mob');
+        const closeBtn = parentNav.querySelector('.navbar-mobile-close');
+
+        menuLinks.classList.remove('navbar-mob-hide'); 
+        closeBtn.classList.remove('navbar-mob-hide');  
+        btn.classList.add('navbar-mob-hide');         
+    });
+});
+
+
+closeMenuBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const parentNav = btn.closest('.navbar-mob');
+        const menuLinks = parentNav.querySelector('.navbar-btns-mob');
+        const openBtn = parentNav.querySelector('.navbar-mobile-open');
+
+        menuLinks.classList.add('navbar-mob-hide');    
+        btn.classList.add('navbar-mob-hide');          
+        openBtn.classList.remove('navbar-mob-hide');   
+    });
+});
+
+
+
+
+
+const englishSection = document.querySelector('.container');
+const tamilSection = document.querySelector('.tamil-container');
+
+
+const allToggles = document.querySelectorAll('.lang-check');
+
+/**
+ * Function to synchronize and switch language
+ * @param {boolean} isChecked - The state of the toggle
+ */
+function switchLanguage(isChecked) {
+    
+    allToggles.forEach(toggle => {
+        toggle.checked = isChecked;
+    });
+
+   
+    if (isChecked) {
+       
+        tamilSection.classList.remove('cont-hides');
+        englishSection.classList.add('cont-hides');
+    } else {
+       
+        englishSection.classList.remove('cont-hides');
+        tamilSection.classList.add('cont-hides');
+    }
+}
+
+
+allToggles.forEach(toggle => {
+    toggle.addEventListener('change', (e) => {
+        switchLanguage(e.target.checked);
+    });
+});
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    switchLanguage(true); 
+});
+    </script>
+</body>
+</html>
